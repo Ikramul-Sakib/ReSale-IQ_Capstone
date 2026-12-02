@@ -17,6 +17,8 @@ let timer = null
 onMounted(() => {
   timer = setInterval(() => auth.refreshSummary(), 30000)
 })
+
+// Clean up the timer when the application component is unmounted.
 onUnmounted(() => clearInterval(timer))
 watch(() => route.fullPath, () => auth.refreshSummary())
 </script>
