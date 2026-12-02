@@ -5,6 +5,7 @@ import NavBar from '@/components/NavBar.vue'
 import ToastHost from '@/components/ToastHost.vue'
 import { useAuthStore } from '@/stores/auth'
 
+// Initialize the authentication store for the application.
 const auth = useAuthStore()
 const route = useRoute()
 let timer = null
