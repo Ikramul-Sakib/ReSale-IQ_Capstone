@@ -1,6 +1,6 @@
 <script setup>
 import AppIcon from './AppIcon.vue'
-
+// Define the rating value for display and editable star selection.
 // Display stars, or pick a rating when `editable` (use with v-model).
 const model = defineModel({ type: Number, default: 0 })
 defineProps({
