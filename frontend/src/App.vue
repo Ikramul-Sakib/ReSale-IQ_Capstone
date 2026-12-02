@@ -20,6 +20,8 @@ onMounted(() => {
 
 // Clean up the timer when the application component is unmounted.
 onUnmounted(() => clearInterval(timer))
+
+// Watch route changes to keep notification data synchronized.
 watch(() => route.fullPath, () => auth.refreshSummary())
 </script>
 
