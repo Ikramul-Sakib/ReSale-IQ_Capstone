@@ -7,6 +7,8 @@ import { useAuthStore } from '@/stores/auth'
 
 // Initialize the authentication store for the application.
 const auth = useAuthStore()
+
+// Track the current route to refresh relevant application data.
 const route = useRoute()
 let timer = null
 
