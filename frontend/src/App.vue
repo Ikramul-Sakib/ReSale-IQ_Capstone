@@ -12,6 +12,7 @@ const auth = useAuthStore()
 const route = useRoute()
 let timer = null
 
+// Refresh application data periodically to keep the interface updated.
 // Keep the message / notification badges fresh.
 onMounted(() => {
   timer = setInterval(() => auth.refreshSummary(), 30000)
