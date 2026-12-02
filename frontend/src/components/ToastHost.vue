@@ -1,6 +1,7 @@
 <script setup>
 import { useToastStore } from '@/stores/toast'
 
+// Initialize the toast store to manage application notifications.
 const toast = useToastStore()
 </script>
 
