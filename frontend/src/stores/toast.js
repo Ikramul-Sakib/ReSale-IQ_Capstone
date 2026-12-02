@@ -1,7 +1,7 @@
 import { defineStore } from 'pinia'
 
 let nextId = 1
-
+// Manage temporary success and error notifications across the application.
 export const useToastStore = defineStore('toast', {
   state: () => ({ items: [] }),
   actions: {
