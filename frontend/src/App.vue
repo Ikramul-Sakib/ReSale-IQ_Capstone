@@ -34,7 +34,7 @@ watch(() => route.fullPath, () => auth.refreshSummary())
   <footer class="site-footer">
     <div class="container row between">
       <span>© {{ new Date().getFullYear() }} ResaleIQ — buy and sell pre-owned items across Bangladesh.</span>
-      <span class="muted">Vue.js · Flask · SQLite</span>
+      <span class="muted">Developed by Ikramul Hassan and SM Hassan Shahariar Nayan</span>
     </div>
   </footer>
   <ToastHost />
