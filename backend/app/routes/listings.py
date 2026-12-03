@@ -179,7 +179,7 @@ def _validate_listing_form(form) -> dict:
     validator = (
         Validator(form)
         .string("title", "Title", required=True, min_len=5, max_len=120)
-        .string("description", "Description", required=True, min_len=20, max_len=5000)
+        .string("description", "Description",  max_len=1000)
         .integer("category_id", "Category", required=True)
         .integer("price", "Price", required=True, min_value=1, max_value=MAX_PRICE)
         .choice("condition", "Condition", CONDITIONS, required=True)
