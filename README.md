@@ -109,10 +109,9 @@ Open **http://localhost:5173**. Vite forwards `/api` and `/uploads` to Flask, so
 
 | Role | Email | Password |
 | --- | --- | --- |
-| Admin | `admin@resaleiq.local` | `Admin@12345` (set `ADMIN_EMAIL` / `ADMIN_PASSWORD` in `backend/.env` before first run to change) |
+| Admin | `admin@resaleiq.local` | `admin12345` |
 | Demo sellers (after `seed-demo`) | `rahim@demo.resaleiq`, `nusrat@demo.resaleiq`, `tanvir@demo.resaleiq` | `Demo@12345` |
 
-Change the admin password after the first login (Profile → Change password).
 
 ### Start again with an empty database
 
