@@ -112,7 +112,6 @@ class Listing(db.Model):
     seller_id = db.Column(db.Integer, db.ForeignKey("users.id", ondelete="CASCADE"), nullable=False, index=True)
     category_id = db.Column(db.Integer, db.ForeignKey("categories.id"), nullable=False, index=True)
     title = db.Column(db.String(120), nullable=False)
-    #description = db.Column(db.Text, nullable=False)
     description = db.Column(db.Text, nullable=True)
     brand = db.Column(db.String(80))
     model = db.Column(db.String(80))
