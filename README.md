@@ -3,12 +3,12 @@
 A moderated marketplace for buying and selling second-hand products in Bangladesh, with an
 AI-assisted price estimator.
 
-S.M. Hasan Shahriar Nayan      -      Frontend Developer      -     Frontend/UI ,Documentation and AI Integration 
+S.M. Hasan Shahriar Nayan      -      Frontend Developer      -     Frontend/UI and Documentation.
 
-Md. Ikramul Hassan             -      Backend  Developer      -     Backend/API ,Database and QA
+Md. Ikramul Hassan             -      Backend  Developer      -     Backend/API ,Database, QA and AI Integration .
 
 
-**Stack:** Vue.js 3 (Vite, Vue Router, Pinia) · Python Flask REST API · SQLite (SQLAlchemy) · Google Gemini (optional)
+**Stack:** Vue.js 3 (Vite, Vue Router, Pinia) · Python Flask REST API · SQLite (SQLAlchemy) · Google Gemini.
 
 ## Features
 
